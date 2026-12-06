@@ -42,10 +42,25 @@ I'm passionate about technology, programming, and Artificial Intelligence. I enj
 
 ---
 
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aneesasaleem&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aneesasaleem&layout=compact&theme=tokyonight)
+
+---
+
 ### 🎯 My Goal
 
 To become an AI Engineer and continuously grow as a developer by learning, experimenting, and building meaningful projects.
 
 ---
+
+### 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aneesasaleem)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aneesa-saleem?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
 
 *Always learning. Always building. Always growing.* ✨
